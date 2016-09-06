@@ -1,5 +1,3 @@
-# Instructions for this job
-
 
 1. Clean up this code created by Dreamweaver
 
