@@ -1,9 +1,11 @@
 
 1. Clean up this code created by Dreamweaver
 
-2. Extract style info and place it into a separate .css file
+2. Convert from present form (HTML4) to HTML5
 
-3. Add code to HTML pages forcing reference to the newly created .css file for style info vs. page level references
+3. Extract style info and place it into a separate .css file
 
-3. Remove the no longer needed (pre-CSS file) style references from HTML files
+4. Add code to HTML pages forcing reference to the newly created .css file for style info vs. page level references
+
+5. Remove the no longer needed (pre-CSS file) style references from HTML files
 
