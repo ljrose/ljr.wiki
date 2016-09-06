@@ -1,6 +1,5 @@
-# INSTRUCTIONS
+# Instructions for this job
 
-Task is to:
 
 1. Clean up this code created by Dreamweaver
 
